@@ -8,7 +8,7 @@ This DEMO is a very early, simplified version. It does only this one thing and i
 
 ## It counts units bought on Amazon within 14 days of an ad click
 
-- **Counted**: units bought on Amazon within 14 days after someone clicked your off-Amazon ad. That includes the advertised products plus other products from the same brand bought along with them. This matches how Amazon's own ads reports count. If you give it prices, it also works out ROAS (sales from ads ÷ ad spend).
+- **Counted**: units bought on Amazon within 14 days after someone clicked your off-Amazon ad. That includes the advertised products plus other products from the same brand bought along with them. The metrics are calculated the same way as in Amazon's own ads reports, with one 14-day attribution window throughout. If you give it prices, it also works out ROAS (sales from ads ÷ ad spend).
 - **Not counted**: people who would have bought anyway are not taken out, so this is not the "extra" sales the ads created.
 - **Market totals only**: one row per market, no per-campaign numbers.
 
@@ -78,7 +78,7 @@ That is a running total from the early versions to now, including the questions 
 ## The full model is not public. It can also do these three things
 
 - Estimate what share of on-Amazon ad orders would have sold without the ads.
-- Count off-Amazon and on-Amazon ads the same way, to compare which pays off better.
+- Compare off-Amazon and on-Amazon ads on the same metrics and the same 14-day window, to see which pays off better.
 - Mark which off-Amazon numbers can be trusted.
 
 ## Tested on simulated data only
