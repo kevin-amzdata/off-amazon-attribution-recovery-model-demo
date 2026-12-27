@@ -1,4 +1,4 @@
-"""Offsite Restore Model - DEMO / 站外還原模型 DEMO 版
+"""Off-Amazon Attribution Recovery Model - DEMO / 站外還原模型 DEMO 版
 
 用法 Usage:
     python3 demo.py 資料夾
@@ -212,7 +212,7 @@ def compute_market_totals(daily, bench, prices=None):
 def _show(df, period):
     print()
     print("站外還原模型 DEMO 版｜市場合計（粗估）")
-    print("Offsite Restore Model DEMO | market totals (rough estimate)")
+    print("Off-Amazon Attribution Recovery Model DEMO | market totals (rough estimate)")
     print(f"期間 Period: {period}")
     print()
     show = df.copy()
