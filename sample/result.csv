@@ -1,3 +1,3 @@
-﻿market,clicks,amazon_clicks,spend,cpc,est_units,est_sales,roas,acos_pct
-AU,8672,7147,12812.85,1.4775,273.0722,18339.529,1.4313,69.8647
-US,49528,49528,26190.28,0.5288,1144.2966,59022.8186,2.2536,44.3731
+﻿market,clicks,amazon_clicks,spend,cpc,amazon_units,est_units,times,est_sales,roas,acos_pct,note,note_en,check,check_en
+AU,8672,7147,12812.85,1.4775,,273.0722,,18339.529,1.4313,69.8647,這個市場沒有 Amazon Attribution 的資料，準度明顯較差，只能參考。,No Amazon Attribution data for this market. Clearly less accurate; rough reference only.,,
+US,49528,49528,26190.28,0.5288,307.0,809.6943,2.6374,41764.0311,1.5946,62.7101,,,,
