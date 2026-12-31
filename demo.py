@@ -358,8 +358,8 @@ def _show(df, period):
     print()
     for r in df.itertuples():
         if pd.isna(r.amazon_units):
-            print(f"{r.market}：Amazon 記到幾件：沒有資料 → 估計 {r.est_units:,.1f} 件")
-            print(f"{r.market}: units recorded by Amazon: no data -> estimated {r.est_units:,.1f}")
+            print(f"{r.market}：沒有 Amazon Attribution 的資料，改用點擊和行情估 → 估計 {r.est_units:,.1f} 件")
+            print(f"{r.market}: no Amazon Attribution data, estimated from clicks and benchmarks -> estimated {r.est_units:,.1f}")
         else:
             zh = "" if pd.isna(r.times) else f"（{r.times:.2f} 倍）"
             en = "" if pd.isna(r.times) else f" ({r.times:.2f}x)"

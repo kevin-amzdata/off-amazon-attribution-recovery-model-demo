@@ -70,10 +70,10 @@ Results are printed on screen and saved to `result.csv`: market, clicks, clicks 
 
 | Market | Recorded by Amazon | Estimated | Times |
 |---|---|---|---|
-| AU | no data | 273.1 units | – |
+| AU | none; estimated from clicks and benchmarks | 273.1 units | – |
 | US | 307 units | 809.7 units | 2.64x |
 
-US has Amazon Attribution data, so both estimates are used. AU shows a market without it: only clicks and benchmarks are used, and it gets a reminder.
+US has Amazon Attribution data, so both estimates are used. AU shows a market without it: the DEMO estimates from clicks and benchmarks instead, and adds a reminder.
 
 A market gets a one-line reminder in these three cases:
 
